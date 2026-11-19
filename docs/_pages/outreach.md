@@ -26,11 +26,6 @@ permalink: /outreach/
 - **Abstract:** <https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2093077>
 - **Poster:** TBA
 
-**4. SPEAK: An AI-Powered Assistant for Earth System Data Discovery and Analysis**
-
-- **Abstract:** <https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2093077>
-- **Poster:** TBA
-
 **5. Advancing Data Stewardship: Automating Data Management Plans using Large Language Models**
 
 - **Abstract:** <https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2092965>
@@ -62,7 +57,7 @@ permalink: /outreach/
 **2. SPEAR Forward Looking Projections Technical Landscape**
 
 - **Presented at:** GFDL 71st Anniversary Celebration
-- **Poster:** <https://docs.google.com/presentation/d/19CHTTGyt8JVNXs7zotAZ5EXg0h_6FxZW/edit?usp=sharing&ouid=101368722164334135251&rtpof=true&sd=true> (Limited Access)
+- **Poster:** Available upon request (Limited Access)
 
 **3. SPEAR Earth System Data Assistant**
 
