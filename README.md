@@ -60,3 +60,5 @@ $ GLOBUS_DEST="$(globus endpoint local-id):/path/to/directory/"
 # Run the transfer in batch mode:
 $ cat /path/to/my_files.txt | globus transfer $SPEAR_FLP_RESTRICTED $GLOBUS_DEST --batch -
 ```
+# Data availability notebook For PTF: 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NOAA-GFDL/spear-flp/blob/main/examples/spear_data_explore.ipynb)
