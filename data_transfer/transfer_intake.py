@@ -40,7 +40,6 @@ DMGET_RSYNC_SCRIPT = "/work/a3r/Documents/code/spear-flp/data_transfer/dmget_tra
 RSYNC_SCRIPT = "/work/a3r/Documents/code/spear-flp/data_transfer/transfer_data.sh"
 
 parser = argparse.ArgumentParser(
-    prog='transfer_intake',
     description='Moves data described by an intake-esm catalog'
 )
 
